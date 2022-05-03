@@ -1,3 +1,6 @@
+# Demo
+Every example you can find under [unit tests](https://github.com/Tesena-smart-testing/WatchUI/tree/master/tests) and under [examples](https://github.com/Tesena-smart-testing/WatchUI/tree/master/examples)
+
 # Basic usage WatchUI  for compare image with Selenium
 
 After installation we create new file test.robot with:
