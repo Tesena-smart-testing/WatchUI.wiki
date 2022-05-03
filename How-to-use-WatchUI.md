@@ -1,3 +1,41 @@
+# Basic usage WatchUI  for compare image with Selenium
+
+After installation we create new file test.robot with:
+
+```robotframework
+*** Settings ***
+
+*** Variables ***
+
+*** Test Cases ***
+
+*** Keywords ***
+
+```
+
+Within `Settings` section import Selenium and WatchUI libraries.
+
+```robotframework
+*** Settings ***
+Library         SeleniumLibrary
+Library         WatchUI.py
+```
+Under Test case we add:
+```
+Compare homapage with baseline
+    Open Browser                https://www.google.com    chrome
+    Capture Page Screenshot     baseline.png
+```
+This open browser and Capture screenshot. Now we must compare image so we add:
+
+```
+Compare Image               baseline.png              baselines/homepage.png    ssim=0.95
+Close Browser
+```
+Now we have result if page is similar or no.
+
+Now just starts robot and thats it.
+
 # Basic usage Tesseract OCR and WatchUI in test
 
 This approach is recommended when we need to test content of PDF files and standard strategy of text recognition (using PyMuPDF keywords) doesn't work. Same applies for testing content of images.
