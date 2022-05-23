@@ -3,7 +3,7 @@ Every example you can find under [unit tests](https://github.com/Tesena-smart-te
 
 # Basic usage WatchUI  for compare image with Selenium
 
-After installation we create new file test.robot with:
+After installation, We create new file test.robot with:
 
 ```robotframework
 *** Settings ***
@@ -35,9 +35,7 @@ This open browser and Capture screenshot. Now we must compare image so we add:
 Compare Image               baseline.png              baselines/homepage.png    ssim=0.95
 Close Browser
 ```
-Now we have result if page is similar or no.
-
-Now just starts robot and thats it.
+Now just starts robot and thats it, We have results if image is similar or not. Be carefull you must have image with same resolution!
 
 # Basic usage Tesseract OCR and WatchUI in test
 
