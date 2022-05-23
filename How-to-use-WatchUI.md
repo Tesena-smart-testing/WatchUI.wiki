@@ -1,4 +1,9 @@
-# Demo
+# Some rules
+* Python => 3.9
+* For comparing image you need use image with same resolution
+* For venv we recommend use [Poetry](https://python-poetry.org/)
+
+# Demos
 Every example you can find under [unit tests](https://github.com/Tesena-smart-testing/WatchUI/tree/master/tests) and under [examples](https://github.com/Tesena-smart-testing/WatchUI/tree/master/examples)
 
 # Basic usage WatchUI  for compare image with Selenium
