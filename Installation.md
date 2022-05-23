@@ -22,7 +22,7 @@ Library         WatchUI
 Alternatively WatchUI can be installed by grabbing the library directly from GitHub repository.
 For that it is required to have installed:
 
-- [python >= 3.5](https://www.python.org/),
+- [python >= 3.9](https://www.python.org/),
 - [pip](https://pip.pypa.io/en/stable/installing/) and
 - [git](https://git-scm.com/)
 
