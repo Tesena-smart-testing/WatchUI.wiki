@@ -26,7 +26,7 @@ Within `Settings` section import Selenium and WatchUI libraries.
 ```robotframework
 *** Settings ***
 Library         SeleniumLibrary
-Library         WatchUI.py
+Library         WatchUI
 ```
 Under Test case we add:
 ```
